@@ -11,8 +11,10 @@ use App\Http\Controllers\LahanController;
 use App\Http\Controllers\JalanController;
 
 // Halaman Publik (Bisa diakses tanpa login)
-Route::get('/', [BerandaController::class, 'index'])->name('beranda');
+Route::view('/', 'landing')->name('landing');
+Route::redirect('/beranda', '/')->name('beranda'); // Backward compatibility
 Route::get('/tabel', [TabelController::class, 'index'])->name('tabel');
+// Gaming demo removed
 
 // Halaman Peta & CRUD (Wajib Login, kalau belum login otomatis dilempar ke halaman /login)
 Route::middleware(['auth'])->group(function () {
