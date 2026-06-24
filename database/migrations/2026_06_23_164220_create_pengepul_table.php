@@ -16,11 +16,9 @@ return new class extends Migration
             $table->decimal('harga_beli', 10, 2)->nullable();
             $table->string('foto')->nullable();
             $table->string('kecamatan')->nullable();
+            $table->text('geom')->nullable();
             $table->timestamps();
         });
-
-        // Menambahkan kolom spasial Point (SRID 4326 untuk WGS84)
-        DB::statement('ALTER TABLE pengepul ADD COLUMN geom geometry(Point, 4326)');
     }
 
     public function down(): void

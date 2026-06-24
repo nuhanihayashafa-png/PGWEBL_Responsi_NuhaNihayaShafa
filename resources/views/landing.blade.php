@@ -3,76 +3,104 @@
 @section('content')
     <div class="container py-5">
         <div class="row align-items-center gy-5">
-            <div class="col-lg-6">
-                <div class="card roblox-box p-5">
-                    <span class="badge bg-info text-dark fw-bold mb-3" style="display: inline-block; width: fit-content;">Platform Pemetaan Spasial</span>
-                    <h1 class="fw-bold mb-4" style="font-size: 2.5rem; line-height: 1.2;">Kelola Data Pertanian dengan Peta Digital</h1>
-                    <p class="text-secondary mb-4" style="font-size: 1.1rem;">Platform terintegrasi untuk memantau lahan pertanian, titik pengepul, pasar tani, dan jaringan akses jalan di Kabupaten Wonosobo secara real-time.</p>
+            <div class="col-xl-7">
+                <div class="roblox-box p-5" style="background: linear-gradient(145deg, #111827 0%, #1f2937 100%);">
+                    <span class="badge bg-info text-dark fw-bold mb-3">Platform Pemetaan Pertanian</span>
+                    <h1 class="text-white fw-bold display-5 mb-4" style="line-height: 1.05;">AgroTrace Wonosobo<br><span class="text-info">Pantau Lahan, Pasar, Pengepul, dan Jalan</span> dalam satu sistem.</h1>
+                    <p class="text-secondary fs-5 mb-4">Aplikasi visual dan informatif untuk pengelolaan data pertanian, monitoring ketersediaan pasar, serta perencanaan jalur distribusi secara cepat dan akurat.</p>
 
-                    <div class="d-flex flex-column flex-sm-row gap-3">
-                        <a href="{{ route('peta') }}" class="btn roblox-btn roblox-btn-primary btn-lg px-5">Buka Peta</a>
-                        <a href="{{ route('tabel') }}" class="btn roblox-btn roblox-btn-accent btn-lg px-5">Lihat Data</a>
+                    <div class="d-flex flex-column flex-sm-row gap-3 mb-4">
+                        <a href="{{ route('peta') }}" class="btn roblox-btn roblox-btn-primary btn-lg">Mulai Peta</a>
+                        <a href="{{ route('tabel') }}" class="btn roblox-btn roblox-btn-accent btn-lg">Telusuri Data</a>
                     </div>
 
-                    <div class="row gx-3 gy-3 mt-5">
-                        <div class="col-sm-6">
-                            <div class="card roblox-box p-4" style="background: linear-gradient(135deg, #FFD93D 0%, #FFC300 100%);">
-                                <h5 class="mb-2 fw-bold" style="color: #1a1a1a;">Lahan</h5>
-                                <p class="mb-0 text-dark">Kelola area pertanian dan komoditas unggulan.</p>
+                    <div class="row g-3">
+                        <div class="col-sm-4">
+                            <div class="roblox-box p-4 bg-white text-center">
+                                <h3 class="fw-bold text-info mb-1">120+</h3>
+                                <p class="mb-0 text-muted">Pengguna Aktif</p>
                             </div>
                         </div>
-                        <div class="col-sm-6">
-                            <div class="card roblox-box p-4" style="background: linear-gradient(135deg, #6BCB77 0%, #4D996D 100%);">
-                                <h5 class="mb-2 fw-bold" style="color: white;">Pengepul</h5>
-                                <p class="mb-0" style="color: white;">Kelola titik penjemputan hasil panen.</p>
+                        <div class="col-sm-4">
+                            <div class="roblox-box p-4 bg-white text-center">
+                                <h3 class="fw-bold text-success mb-1">250 Ha</h3>
+                                <p class="mb-0 text-muted">Luas Terkelola</p>
                             </div>
                         </div>
-                        <div class="col-sm-6">
-                            <div class="card roblox-box p-4" style="background: linear-gradient(135deg, #FF6B9D 0%, #C44569 100%);">
-                                <h5 class="mb-2 fw-bold" style="color: white;">Pasar</h5>
-                                <p class="mb-0" style="color: white;">Pantau harga dan lokasi pasar tani.</p>
-                            </div>
-                        </div>
-                        <div class="col-sm-6">
-                            <div class="card roblox-box p-4" style="background: linear-gradient(135deg, #00A4EF 0%, #0088CC 100%);">
-                                <h5 class="mb-2 fw-bold" style="color: white;">Jalan</h5>
-                                <p class="mb-0" style="color: white;">Analisis jaringan akses distribusi.</p>
+                        <div class="col-sm-4">
+                            <div class="roblox-box p-4 bg-white text-center">
+                                <h3 class="fw-bold text-warning mb-1">4</h3>
+                                <p class="mb-0 text-muted">Layer Utama</p>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <div class="col-lg-6">
-                <div class="card roblox-box p-5">
-                    <h2 class="fw-bold mb-4" style="font-size: 1.8rem;">Mengapa AgroTrace?</h2>
-                    <ul class="list-unstyled text-dark fs-6">
-                        <li class="mb-3"><span class="fw-bold">Data Terpusat</span><br>Semua titik produksi, distribusi, dan pasar dalam satu platform.</li>
-                        <li class="mb-3"><span class="fw-bold">Edit di Peta</span><br>Perbarui posisi lokasi, jalur, dan batas lahan secara langsung.</li>
-                        <li class="mb-3"><span class="fw-bold">Laporan Visual</span><br>Informasi mudah dibaca dengan peta interaktif dan legend lengkap.</li>
-                        <li class="mb-3"><span class="fw-bold">Akses Cepat</span><br>Interface intuitif untuk tim lapangan dan pengambil keputusan.</li>
-                    </ul>
-                    <div class="row g-3 mt-5">
-                        <div class="col-sm-6">
-                            <div class="card roblox-box p-4" style="background: linear-gradient(135deg, #00A4EF 0%, #0088CC 100%);">
-                                <p class="mb-1 small" style="color: white;">Pengguna Aktif</p>
-                                <h3 class="fw-bold mb-0" style="color: white;">120+</h3>
+            <div class="col-xl-5">
+                <div class="roblox-box p-4" style="background: #0f172a;">
+                    <h2 class="text-white fw-bold mb-4">Ringkasan Cepat</h2>
+                    <div class="row g-3">
+                        <div class="col-12">
+                            <div class="p-4 rounded-4" style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08);">
+                                <h5 class="text-info fw-bold mb-2">Lahan & Komoditas</h5>
+                                <p class="text-secondary mb-0">Lihat detail lahan, komoditas, luas, dan produksi dalam satu tampilan.</p>
                             </div>
                         </div>
-                        <div class="col-sm-6">
-                            <div class="card roblox-box p-4" style="background: linear-gradient(135deg, #6BCB77 0%, #4D996D 100%);">
-                                <p class="mb-1 small" style="color: white;">Area Terkelola</p>
-                                <h3 class="fw-bold mb-0" style="color: white;">250 Ha</h3>
+                        <div class="col-12">
+                            <div class="p-4 rounded-4" style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08);">
+                                <h5 class="text-success fw-bold mb-2">Pengepul & Distribusi</h5>
+                                <p class="text-secondary mb-0">Pantau titik penjemputan panen dan rute distribusi yang efisien.</p>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="p-4 rounded-4" style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08);">
+                                <h5 class="text-warning fw-bold mb-2">Pasar Tani</h5>
+                                <p class="text-secondary mb-0">Periksa harga pasar, jenis pasar, dan lokasi dengan cepat.</p>
                             </div>
                         </div>
                     </div>
+                </div>
+            </div>
+        </div>
 
-                    <div class="mt-5 p-4 roblox-box" style="background: #f0f2f5;">
-                        <h5 class="fw-bold mb-3">Fitur Utama</h5>
-                        <p class="mb-2">Visualisasi peta interaktif dengan layer dinamis</p>
-                        <p class="mb-2">Manajemen data lapangan secara real-time</p>
-                        <p class="mb-0">Pelaporan komoditas dan kondisi infrastruktur jalan</p>
-                    </div>
+        <div class="row g-4 mt-5">
+            <div class="col-lg-4">
+                <div class="roblox-box p-4 h-100">
+                    <h4 class="fw-bold mb-3">Data Terpusat</h4>
+                    <p class="text-muted">Kumpulkan semua informasi lapangan dalam satu sumber kebenaran untuk tim Anda.</p>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="roblox-box p-4 h-100">
+                    <h4 class="fw-bold mb-3">Pengelolaan Peta Interaktif</h4>
+                    <p class="text-muted">Gunakan peta yang bisa diedit untuk memperbarui posisi titik dan jalur langsung dari browser.</p>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="roblox-box p-4 h-100">
+                    <h4 class="fw-bold mb-3">Laporan Visual</h4>
+                    <p class="text-muted">Dapatkan insight cepat dari peta, statistik, dan lapisan data yang mudah dipahami.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4 mt-5 align-items-center">
+            <div class="col-lg-6">
+                <div class="roblox-box p-5" style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08);">
+                    <h3 class="text-white fw-bold mb-4">Misi Kami</h3>
+                    <p class="text-secondary mb-4">Mendukung pengelolaan pertanian lokal dengan teknologi pemetaan yang sederhana, akurat, dan dapat diandalkan. AgroTrace membantu pengambil keputusan dan petani tetap terhubung dengan kondisi lapangan secara real-time.</p>
+                    <a href="{{ route('peta') }}" class="btn roblox-btn roblox-btn-primary">Lihat Peta Sekarang</a>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="roblox-box p-5 bg-white">
+                    <h3 class="fw-bold mb-3">Fitur Unggulan</h3>
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-3"><span class="fw-bold">• Dashboard intuitif</span><br><small class="text-muted">Mudah dipahami oleh pengguna baru maupun tim lapangan.</small></li>
+                        <li class="mb-3"><span class="fw-bold">• Edit lokasi langsung</span><br><small class="text-muted">Perbarui data titik, jalur, dan area tanpa harus keluar dari peta.</small></li>
+                        <li class="mb-3"><span class="fw-bold">• Statistik komoditas</span><br><small class="text-muted">Lihat ringkasan harga dan jenis komoditas secara sekilas.</small></li>
+                    </ul>
                 </div>
             </div>
         </div>

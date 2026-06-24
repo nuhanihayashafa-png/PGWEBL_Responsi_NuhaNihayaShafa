@@ -16,10 +16,9 @@ return new class extends Migration
             $table->decimal('harga_jual', 10, 2)->nullable();
             $table->string('foto')->nullable();
             $table->string('kecamatan')->nullable();
+            $table->text('geom')->nullable();
             $table->timestamps();
         });
-
-        DB::statement('ALTER TABLE pasar ADD COLUMN geom geometry(Point, 4326)');
     }
 
     public function down(): void

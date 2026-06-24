@@ -14,11 +14,9 @@ return new class extends Migration
             $table->string('komoditas');
             $table->decimal('luas_ha', 10, 2)->nullable();
             $table->string('kecamatan')->nullable();
+            $table->text('geom')->nullable();
             $table->timestamps();
         });
-
-        // Lahan menggunakan tipe spasial Polygon
-        DB::statement('ALTER TABLE lahan ADD COLUMN geom geometry(Polygon, 4326)');
     }
 
     public function down(): void

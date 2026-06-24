@@ -110,65 +110,10 @@
             font-weight: 700;
         }
 
-        /* Sidebar */
-        .app-sidebar {
-            position: fixed;
-            left: 0;
-            top: 0;
-            height: 100vh;
-            width: 88px;
-            background: #0f0f0f;
-            border-right: 2px solid rgba(0,164,239,0.12);
-            z-index: 1050;
-            padding-top: 72px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .app-sidebar nav {
-            display: flex;
-            flex-direction: column;
-            gap: 18px;
-            align-items: center;
-        }
-
-        .app-sidebar a {
-            text-decoration: none;
-            color: #cbd8e6;
-            font-size: 12px;
-            text-align: center;
-        }
-
-        .app-sidebar .icon-btn {
-            width: 56px;
-            height: 56px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 10px;
-            background: transparent;
-            border: 2px solid transparent;
-            transition: all 0.18s ease;
-        }
-
-        .app-sidebar .icon-btn.active, .app-sidebar .icon-btn:hover {
-            background: linear-gradient(135deg, #00A4EF 0%, #0088CC 100%);
-            color: white !important;
-            transform: translateY(-4px);
-            box-shadow: 0 8px 24px rgba(0,164,239,0.18);
-        }
-
-        /* Content wrapper to account for sidebar */
         .app-main {
-            margin-left: 88px;
             min-height: calc(100vh - 76px);
-            transition: margin-left 0.2s ease;
-        }
-
-        @media (max-width: 768px) {
-            .app-sidebar { transform: translateX(-100%); }
-            .app-main { margin-left: 0; }
+            transition: margin 0.2s ease;
+            padding-bottom: 40px;
         }
 
         /* Backward compatibility with cartoon-box */
@@ -246,37 +191,6 @@
             </div>
         </div>
     </nav>
-
-    <!-- Sidebar (site-wide) -->
-    <aside class="app-sidebar">
-        <nav>
-            <a href="{{ route('beranda') }}" class="text-center">
-                <div class="icon-btn active">🏠</div>
-                <div style="font-size:11px; margin-top:6px;">Home</div>
-            </a>
-            <a href="{{ route('peta') }}" class="text-center">
-                <div class="icon-btn">🗺️</div>
-                <div style="font-size:11px; margin-top:6px;">Map</div>
-            </a>
-            <a href="{{ route('tabel') }}" class="text-center">
-                <div class="icon-btn">📊</div>
-                <div style="font-size:11px; margin-top:6px;">Data</div>
-            </a>
-            @auth
-            @if (\Illuminate\Support\Facades\Route::has('profile.show'))
-            <a href="{{ route('profile.show') }}" class="text-center">
-                <div class="icon-btn">👤</div>
-                <div style="font-size:11px; margin-top:6px;">Profile</div>
-            </a>
-            @else
-            <a href="#" class="text-center">
-                <div class="icon-btn">👤</div>
-                <div style="font-size:11px; margin-top:6px;">Profile</div>
-            </a>
-            @endif
-            @endauth
-        </nav>
-    </aside>
 
     <div id="toast-container" class="position-fixed bottom-0 end-0 p-3" style="z-index: 9999"></div>
 
